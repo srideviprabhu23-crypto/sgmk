@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { cn } from "@/lib/utils";
 
 export function Stats() {
   return (
@@ -22,11 +23,11 @@ export function Stats() {
           Reliable, Safe, and Validated
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
-            { label: "System Uptime", value: "99.9%", sub: "Enterprise Grade" },
-            { label: "Global Businesses", value: "200+", sub: "Trusted Partners" },
-            { label: "Efficiency Gain", value: "95%", sub: "Increased Output" }
+            { label: "Placement Rate", value: "95%", sub: "Career Success" },
+            { label: "Students Trained", value: "2000+", sub: "Industry Ready" },
+            { label: "Hiring Partners", value: "500+", sub: "Top IT Companies" }
           ].map((stat, i) => (
             <motion.div
               key={i}
@@ -34,7 +35,10 @@ export function Stats() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="glass p-8 rounded-3xl border-white/5 bg-white/5 hover:bg-white/10 transition-all hover:shadow-[0_0_30px_rgba(217,70,239,0.1)]"
+              className={cn(
+                "glass p-8 rounded-3xl border-white/5 bg-white/5 hover:bg-white/10 transition-all hover:shadow-[0_0_30px_rgba(255,215,0,0.1)]",
+                i === 2 && "sm:col-span-2 lg:col-span-1"
+              )}
             >
               <div className="text-5xl md:text-6xl font-display font-bold text-primary mb-2 drop-shadow-[0_0_10px_rgba(217,70,239,0.3)]">
                 {stat.value}

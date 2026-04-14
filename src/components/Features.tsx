@@ -48,7 +48,7 @@ export function Features() {
         <span className="px-4 py-1.5 rounded-full bg-primary/10 text-slate-800 text-sm font-bold mb-4 inline-block border border-primary/20 uppercase tracking-wider">
           Training Features
         </span>
-        <h2 className="text-4xl md:text-6xl font-display font-bold tracking-tight text-slate-900">
+        <h2 className="text-4xl md:text-6xl font-display font-bold tracking-tight text-slate-900 leading-tight">
           Why Choose SGMK Tech?
         </h2>
         <p className="text-slate-500 mt-4 max-w-2xl mx-auto">

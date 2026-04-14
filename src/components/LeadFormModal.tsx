@@ -46,7 +46,7 @@ export function LeadFormModal({ isOpen, onClose }: LeadFormModalProps) {
             <div className="p-8 md:p-10">
               <button 
                 onClick={onClose}
-                className="absolute top-6 right-6 p-2 rounded-full hover:bg-slate-100 text-slate-400 hover:text-slate-600 transition-colors"
+                className="absolute top-6 right-6 p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 transition-colors z-10"
               >
                 <X className="w-5 h-5" />
               </button>
